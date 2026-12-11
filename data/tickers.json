@@ -2,7 +2,7 @@
   "success": true,
   "data": [
     {
-      "symbol": "000149"
+      "symbol": "000327"
     },
     {
       "symbol": "00400A",
@@ -83,6 +83,36 @@
       "symbol": "00418A",
       "industry": "00",
       "name": "主動復華台灣新星"
+    },
+    {
+      "symbol": "00419A",
+      "industry": "00",
+      "name": "主動施羅德AI台股"
+    },
+    {
+      "symbol": "00420A",
+      "industry": "00",
+      "name": "主動野村亞洲科技"
+    },
+    {
+      "symbol": "00421A",
+      "industry": "00",
+      "name": "主動摩根日本鑫收"
+    },
+    {
+      "symbol": "00422A",
+      "industry": "00",
+      "name": "主動摩根歐洲鑫收"
+    },
+    {
+      "symbol": "00423A",
+      "industry": "00",
+      "name": "主動聯博全球高息"
+    },
+    {
+      "symbol": "00425A",
+      "industry": "00",
+      "name": "主動聯博未來龍頭"
     },
     {
       "symbol": "0050",
@@ -308,6 +338,11 @@
       "symbol": "00661",
       "industry": "00",
       "name": "元大日經225"
+    },
+    {
+      "symbol": "00662",
+      "industry": "00",
+      "name": "富邦NASDAQ"
     },
     {
       "symbol": "00663L",
@@ -1125,6 +1160,11 @@
       "name": "平衡兆豐台美動能"
     },
     {
+      "symbol": "009830",
+      "industry": "00",
+      "name": "中信金屬及礦業"
+    },
+    {
       "symbol": "009831",
       "industry": "00",
       "name": "FT核心AI電力算力"
@@ -1133,6 +1173,21 @@
       "symbol": "009832",
       "industry": "00",
       "name": "兆豐美國黃金"
+    },
+    {
+      "symbol": "009833",
+      "industry": "00",
+      "name": "野村韓國科技30"
+    },
+    {
+      "symbol": "009834",
+      "industry": "00",
+      "name": "貝萊德世界黃金"
+    },
+    {
+      "symbol": "009835",
+      "industry": "00",
+      "name": "貝萊德世界礦業"
     },
     {
       "symbol": "00983A",
@@ -2305,6 +2360,11 @@
       "name": "冠軍"
     },
     {
+      "symbol": "1808",
+      "industry": "14",
+      "name": "潤隆"
+    },
+    {
       "symbol": "1809",
       "industry": "08",
       "name": "中釉"
@@ -3093,11 +3153,6 @@
       "symbol": "2430",
       "industry": "29",
       "name": "燦坤"
-    },
-    {
-      "symbol": "2431",
-      "industry": "28",
-      "name": "聯昌"
     },
     {
       "symbol": "2432",
@@ -5310,11 +5365,6 @@
       "name": "群益期"
     },
     {
-      "symbol": "6108",
-      "industry": "28",
-      "name": "競國"
-    },
-    {
       "symbol": "6112",
       "industry": "30",
       "name": "邁達特"
@@ -5358,11 +5408,6 @@
       "symbol": "6139",
       "industry": "31",
       "name": "亞翔"
-    },
-    {
-      "symbol": "6141",
-      "industry": "28",
-      "name": "柏承"
     },
     {
       "symbol": "6142",
@@ -6187,7 +6232,7 @@
     {
       "symbol": "6949",
       "industry": "22",
-      "name": "沛爾生醫*-創"
+      "name": "沛爾*-創"
     },
     {
       "symbol": "6951",
