@@ -559,6 +559,10 @@ async function fetchTaifex(objId, contractName) {
         "Accept": "application/json"
       }
     });
+    const text = await res.text();
+    if (!res.ok || text.trim().startsWith("<")) {
+      throw new Error(`TAIFEX 來源異常或遭驗證攔截（HTTP ${res.status}）`);
+    }
     const data = await res.json();
 
     // const item = data.find(d => d.contract === contract);
