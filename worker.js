@@ -563,7 +563,7 @@ async function fetchTaifex(objId, contractName) {
     if (!res.ok || text.trim().startsWith("<")) {
       throw new Error(`TAIFEX 來源異常或遭驗證攔截（HTTP ${res.status}）`);
     }
-    const data = await res.json();
+    const data = JSON.parse(text);
 
     // const item = data.find(d => d.contract === contract);
     let item;
@@ -4608,7 +4608,7 @@ async function handleCronInner(env, twTime, twHour, twDay, currentYear) {
     fetchHiStock("stocktop2017", "TWN", "指數", "成交量(口)"),
     // fetchCnyesTwn(), // 富台指
     fetchSina("hf_OIL"),
-    fetchSina("hf_VX"),
+    // fetchSina("hf_VX"),
     // fetchYahooFinance("^VIX", 1, 1),
     fetchFugleQuote("2330", env),
   ]);
@@ -4644,7 +4644,7 @@ async function handleCronInner(env, twTime, twHour, twDay, currentYear) {
   }
 
   // 台股日盤時間是從早上9點到下午1點半，不過我們的 cron 是每小時整點，所以實際上是從早上9點到下午2點會有日盤資料
-  if (twHour > 9 && twHour <= 14) {
+  if (twHour >= 9 && twHour <= 14) {
     if (taifex_day.success && taifex_day.price >= 0) {
       const sign = taifex_day.updown > 0 ? '▲' : taifex_day.updown < 0 ? '▼' : '';
       lines.push(`台股期貨日盤：${taifex_day.price.toFixed(0)} (${sign}${Math.abs(taifex_day.updown).toFixed(0)})`);
