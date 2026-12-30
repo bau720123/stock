@@ -2,7 +2,7 @@
   "success": true,
   "data": [
     {
-      "symbol": "000327"
+      "symbol": "000155"
     },
     {
       "symbol": "00400A",
@@ -1188,6 +1188,11 @@
       "symbol": "009835",
       "industry": "00",
       "name": "貝萊德世界礦業"
+    },
+    {
+      "symbol": "009836",
+      "industry": "00",
+      "name": "華南永昌娛樂科技"
     },
     {
       "symbol": "00983A",
@@ -2755,11 +2760,6 @@
       "name": "華通"
     },
     {
-      "symbol": "2314",
-      "industry": "27",
-      "name": "台揚"
-    },
-    {
       "symbol": "2316",
       "industry": "28",
       "name": "楠梓電"
@@ -3153,6 +3153,11 @@
       "symbol": "2430",
       "industry": "29",
       "name": "燦坤"
+    },
+    {
+      "symbol": "2431",
+      "industry": "28",
+      "name": "聯昌"
     },
     {
       "symbol": "2432",
@@ -4702,7 +4707,7 @@
     {
       "symbol": "3708",
       "industry": "35",
-      "name": "上緯投控"
+      "name": "上緯控股"
     },
     {
       "symbol": "3711",
@@ -5365,6 +5370,11 @@
       "name": "群益期"
     },
     {
+      "symbol": "6108",
+      "industry": "28",
+      "name": "競國"
+    },
+    {
       "symbol": "6112",
       "industry": "30",
       "name": "邁達特"
@@ -5408,6 +5418,11 @@
       "symbol": "6139",
       "industry": "31",
       "name": "亞翔"
+    },
+    {
+      "symbol": "6141",
+      "industry": "28",
+      "name": "柏承"
     },
     {
       "symbol": "6142",
@@ -5913,11 +5928,6 @@
       "symbol": "6672",
       "industry": "28",
       "name": "騰輝電子-KY"
-    },
-    {
-      "symbol": "6674",
-      "industry": "27",
-      "name": "鋐寶科技"
     },
     {
       "symbol": "6689",
@@ -6450,14 +6460,34 @@
       "name": "永悅健康-創"
     },
     {
+      "symbol": "7843",
+      "industry": "24",
+      "name": "英柏得"
+    },
+    {
       "symbol": "7855",
       "industry": "20",
       "name": "和運租車"
     },
     {
+      "symbol": "7861",
+      "industry": "28",
+      "name": "貝爾威勒"
+    },
+    {
       "symbol": "7867",
       "industry": "38",
       "name": "特力屋"
+    },
+    {
+      "symbol": "7874",
+      "industry": "20",
+      "name": "禾碩康-KY"
+    },
+    {
+      "symbol": "7901",
+      "industry": "27",
+      "name": "大大寬頻"
     },
     {
       "symbol": "8011",
@@ -6498,6 +6528,11 @@
       "symbol": "8046",
       "industry": "28",
       "name": "南電"
+    },
+    {
+      "symbol": "8058",
+      "industry": "31",
+      "name": "耐特"
     },
     {
       "symbol": "8070",
