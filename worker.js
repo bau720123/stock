@@ -565,6 +565,14 @@ async function fetchTaifex(objId, contractName) {
     }
     if (!res.ok || text.trim().startsWith("<")) {
       throw new Error(`TAIFEX 來源異常（HTTP ${res.status}）`);
+	  // 把所有回應標頭轉成物件，直接回傳出來看
+	  /*const headers = Object.fromEntries(res.headers.entries());
+	  return json({
+	    success: false,
+	    status: res.status,
+	    headers,
+	    body: text,
+	  }, 502);*/
     }
     const data = JSON.parse(text);
 
