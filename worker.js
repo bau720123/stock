@@ -564,7 +564,7 @@ async function fetchTaifex(objId, contractName) {
       throw new Error(`TAIFEX 遭驗證攔截（HTTP 403）`);
     }
     if (!res.ok || text.trim().startsWith("<")) {
-      throw new Error(`TAIFEX 來源異常或遭驗證攔截（HTTP ${res.status}）`);
+      throw new Error(`TAIFEX 來源異常（HTTP ${res.status}）`);
     }
     const data = JSON.parse(text);
 
